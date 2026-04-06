@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: insuretech-test-app
+  labels:
+    app: insuretech-test-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: insuretech-test-app
+  template:
+    metadata:
+      labels:
+        app: insuretech-test-app
+    spec:
+      containers:
+        - name: insuretech-test-app
+          image: insuretech-test-app:local
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8080
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "20Mi"
+            limits:
+              cpu: "300m"
+              memory: "30Mi"
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 8080
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /metrics
+              port: 8080
+            initialDelaySeconds: 10
+            periodSeconds: 20

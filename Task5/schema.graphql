@@ -1,0 +1,52 @@
+"""
+Client-info GraphQL schema
+Built from existing REST contract:
+- GET /clients/{id}
+- GET /clients/{id}/documents
+- GET /clients/{id}/relatives
+"""
+schema {
+  query: Query
+}
+
+type Query {
+  """
+  Получить карточку клиента по ID.
+  Через вложенные поля можно запросить только нужные атрибуты
+  и связанные данные клиента.
+  """
+  client(id: ID!): Client
+}
+
+type Client {
+  id: ID!
+  name: String
+  age: Int
+
+  """
+  Документы клиента.
+  Аналог REST: GET /clients/{id}/documents
+  """
+  documents: [Document!]!
+
+  """
+  Родственники клиента.
+  Аналог REST: GET /clients/{id}/relatives
+  """
+  relatives: [Relative!]!
+}
+
+type Document {
+  id: ID!
+  type: String
+  number: String
+  issueDate: String
+  expiryDate: String
+}
+
+type Relative {
+  id: ID!
+  relationType: String
+  name: String
+  age: Int
+}

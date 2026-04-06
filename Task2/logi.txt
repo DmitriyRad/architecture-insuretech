@@ -1,0 +1,27 @@
+dmitriyradchenko@MacBook-Pro-Dmitriy architecture-insuretech % kubectl get events --sort-by=.metadata.creationTimestamp
+LAST SEEN   TYPE      REASON                    OBJECT                                            MESSAGE
+65m         Warning   Failed                    pod/insuretech-test-app-85df4bc975-fgrh5          Error: ImagePullBackOff
+61m         Normal    BackOff                   pod/insuretech-test-app-85df4bc975-fgrh5          Back-off pulling image "ghcr.io/yandex-practicum/scaletestapp@sha256:eff20ae3ae2d596375f9ed6d612a78d149a35a66cd2907ea90d7175ca918c993"
+61m         Warning   FailedGetResourceMetric   horizontalpodautoscaler/insuretech-test-app-hpa   failed to get memory utilization: unable to get metrics for resource memory: no metrics returned from resource metrics API
+61m         Normal    SuccessfulCreate          replicaset/insuretech-test-app-6f455b6dd4         Created pod: insuretech-test-app-6f455b6dd4-8mxbk
+3m1s        Normal    Pulled                    pod/insuretech-test-app-6f455b6dd4-8mxbk          Container image "insuretech-test-app:local" already present on machine and can be accessed by the pod
+3m1s        Normal    Created                   pod/insuretech-test-app-6f455b6dd4-8mxbk          Container created
+3m1s        Normal    Started                   pod/insuretech-test-app-6f455b6dd4-8mxbk          Container started
+61m         Normal    ScalingReplicaSet         deployment/insuretech-test-app                    Scaled up replica set insuretech-test-app-6f455b6dd4 from 0 to 1
+60m         Normal    Scheduled                 pod/insuretech-test-app-6f455b6dd4-8mxbk          Successfully assigned default/insuretech-test-app-6f455b6dd4-8mxbk to minikube
+21m         Warning   FailedToCreateEndpoint    endpoints/kubernetes-dashboard                    Failed to create endpoint for service kubernetes-dashboard/kubernetes-dashboard: Unauthorized
+20m         Warning   FailedGetScale            horizontalpodautoscaler/insuretech-test-app-hpa   Unauthorized
+8m46s       Normal    Scheduled                 pod/insuretech-test-app-6f455b6dd4-fpxw7          Successfully assigned default/insuretech-test-app-6f455b6dd4-fpxw7 to minikube
+8m47s       Normal    SuccessfulCreate          replicaset/insuretech-test-app-6f455b6dd4         Created pod: insuretech-test-app-6f455b6dd4-fpxw7
+8m47s       Normal    ScalingReplicaSet         deployment/insuretech-test-app                    Scaled up replica set insuretech-test-app-6f455b6dd4 from 1 to 2
+8m47s       Normal    SuccessfulRescale         horizontalpodautoscaler/insuretech-test-app-hpa   New size: 2; reason: memory resource utilization (percentage of request) above target
+8m46s       Normal    Created                   pod/insuretech-test-app-6f455b6dd4-fpxw7          Container created
+8m46s       Normal    Pulled                    pod/insuretech-test-app-6f455b6dd4-fpxw7          Container image "insuretech-test-app:local" already present on machine and can be accessed by the pod
+8m46s       Normal    Started                   pod/insuretech-test-app-6f455b6dd4-fpxw7          Container started
+4m46s       Normal    SuccessfulCreate          replicaset/insuretech-test-app-6f455b6dd4         Created pod: insuretech-test-app-6f455b6dd4-vxklc
+4m45s       Normal    Scheduled                 pod/insuretech-test-app-6f455b6dd4-vxklc          Successfully assigned default/insuretech-test-app-6f455b6dd4-vxklc to minikube
+4m46s       Normal    SuccessfulRescale         horizontalpodautoscaler/insuretech-test-app-hpa   New size: 3; reason: memory resource utilization (percentage of request) above target
+4m46s       Normal    Pulled                    pod/insuretech-test-app-6f455b6dd4-vxklc          Container image "insuretech-test-app:local" already present on machine and can be accessed by the pod
+4m46s       Normal    Started                   pod/insuretech-test-app-6f455b6dd4-vxklc          Container started
+4m46s       Normal    ScalingReplicaSet         deployment/insuretech-test-app                    Scaled up replica set insuretech-test-app-6f455b6dd4 from 2 to 3
+4m46s       Normal    Created                   pod/insuretech-test-app-6f455b6dd4-vxklc          Container created
