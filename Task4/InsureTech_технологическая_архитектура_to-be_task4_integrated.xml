@@ -1,0 +1,839 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="to-be" id="to-be-61491173">
+    <mxGraphModel dx="4553" dy="2000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="96" edge="1" parent="1" source="22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;" target="47">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="2260" y="250" />
+              <mxPoint x="2260" y="479" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1IxOFmZ9J515l1AEp_BZ-255" parent="1" style="vsdxID=5;fillColor=none;gradientColor=none;strokeColor=none;shadow=1;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+          <mxGeometry height="984.5" width="981" x="1659" y="45.5" as="geometry" />
+        </mxCell>
+        <mxCell id="1IxOFmZ9J515l1AEp_BZ-256" parent="1IxOFmZ9J515l1AEp_BZ-255" style="vsdxID=6;fillColor=#ffffff;gradientColor=none;shape=stencil(vVNhD4IgEP01fNQRLJefzf4HS1QWgTsp7d8HoaVRa7PNb8fdO969g4do1tas4Yjg1oA+8U4UpkZ0jwgRquYgjI0QzRHNSg28An1RhT83zCFddNZXd0Pv+7DrIPjmTymOE/rIHDyYwdFWYQAnMd56PIwNMd35TAAZEBs8UPQR60UbgTbMCK1m9JJBxSNLFpWSVbNS23HeBOlhPCnUREtK4/Qz+VI1z+GD/awgJyAfp1uqJtzPak8TfIv/3uXLYlYQ8sMvNng5rRRSeqNO6+/OtCnvaprfAQ==);strokeColor=none;shadow=1;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+          <mxGeometry height="984.5" width="981" as="geometry" />
+        </mxCell>
+        <mxCell id="1IxOFmZ9J515l1AEp_BZ-265" parent="1" style="verticalAlign=middle;align=center;overflow=width;vsdxID=5;fillColor=#e3ebff;gradientColor=none;shape=stencil(vVNBDsIgEHwNRwxCjHqu+g9iaUtEaBa09fdSwdpi9dBDb8vOwOwsGcQyW/FaIEqsA3MRjcxdhdgBUSp1JUA6XyF2RCwrDIgSzE3n4VzzjtlVV3PvXmjDPdLdoOQRTrvtavNqnAKXw9mDELkBIhDJaxrJZIy/YRLfbjFvpcVgHHfS6JGu4lAK7GVwoXg5gmwjRP3VjoMpqQcm9tPKs0z0Y6crWcBHqt0PN8tJspXFfmNKdpaBH8tYwML/VPjiE6dCKhXSOMTT+PlWiC47PgE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:22.58px;font-family:Arial;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="151" x="-40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="1IxOFmZ9J515l1AEp_BZ-251" parent="1" style="vsdxID=5;fillColor=none;gradientColor=none;strokeColor=none;shadow=1;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+          <mxGeometry height="1649.5" width="1070" x="450" y="120.5" as="geometry" />
+        </mxCell>
+        <mxCell id="1IxOFmZ9J515l1AEp_BZ-252" parent="1IxOFmZ9J515l1AEp_BZ-251" style="vsdxID=6;fillColor=#ffffff;gradientColor=none;shape=stencil(vVNhD4IgEP01fNQRLJefzf4HS1QWgTsp7d8HoaVRa7PNb8fdO969g4do1tas4Yjg1oA+8U4UpkZ0jwgRquYgjI0QzRHNSg28An1RhT83zCFddNZXd0Pv+7DrIPjmTymOE/rIHDyYwdFWYQAnMd56PIwNMd35TAAZEBs8UPQR60UbgTbMCK1m9JJBxSNLFpWSVbNS23HeBOlhPCnUREtK4/Qz+VI1z+GD/awgJyAfp1uqJtzPak8TfIv/3uXLYlYQ8sMvNng5rRRSeqNO6+/OtCnvaprfAQ==);strokeColor=none;shadow=1;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+          <mxGeometry height="1649.5" width="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="204" parent="1IxOFmZ9J515l1AEp_BZ-251" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="Transactional Outbox&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;в core-app DB&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="600" y="919.5" as="geometry" />
+        </mxCell>
+        <mxCell id="203" parent="1IxOFmZ9J515l1AEp_BZ-251" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="Transactional Outbox&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;в aggregator DB&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="400" y="919.5" as="geometry" />
+        </mxCell>
+        <mxCell id="201" parent="1IxOFmZ9J515l1AEp_BZ-251" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="Outbox relay&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;ins-product-aggregator&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="790" y="309.5" as="geometry" />
+        </mxCell>
+        <mxCell id="226" edge="1" parent="1IxOFmZ9J515l1AEp_BZ-251" source="203" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#6c8ebf;fontSize=11;dashed=1;" target="201" value="read outbox">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="944.5" />
+              <mxPoint x="320" y="179.5" />
+              <mxPoint x="770" y="179.5" />
+              <mxPoint x="770" y="315.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="234" parent="1IxOFmZ9J515l1AEp_BZ-251" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontColor=#000000;" value="Outbox relay&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;osago-aggregator&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="570" y="1539.5" as="geometry" />
+        </mxCell>
+        <mxCell id="2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=24;fontStyle=1;" value="InsureTech - технологическая архитектура to-be" vertex="1">
+          <mxGeometry height="40" width="900" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="Цель: 24/7, 99.9% availability, RTO 45 мин, RPO 15 мин, одинаковая скорость загрузки страниц по регионам РФ" vertex="1">
+          <mxGeometry height="30" width="1150" x="20" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Клиенты РФ&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;web / mobile&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="130" x="-30" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Партнёрские системы&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;B2B API&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="130" x="-30" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="sfvX7E3skao7noLadGRp-124" edge="1" parent="1" source="6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sfvX7E3skao7noLadGRp-125" connectable="0" parent="sfvX7E3skao7noLadGRp-124" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: rgb(27, 29, 30);&quot;&gt;static content&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0978" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Global DNS / GSLB&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;health checks primary/DR&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="180" x="220" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="CDN&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;выдача статики по ближайшему edge&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="180" x="220" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="shape=mxgraph.basic.folder;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Object Storage&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;frontend static assets + backups&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="180" x="220" y="499" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Regional Application Load Balancer&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;health check Ingress&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="220" x="520" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Ingress Controller&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;routes only to ready pods&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="780" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="Redis Cache&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;тарифы / продукты / сессии&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="170" x="1010" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#4fc3f7;dashed=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="AZ-1" vertex="1">
+          <mxGeometry height="310" width="220" x="510" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#4fc3f7;dashed=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="AZ-2" vertex="1">
+          <mxGeometry height="310" width="220" x="750" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#4fc3f7;dashed=1;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="AZ-3" vertex="1">
+          <mxGeometry height="310" width="220" x="990" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="InsureTech Web&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="530" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="core-app&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="530" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="client-info&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="530" y="411" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="ins-product-aggregator&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="530" y="459" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="ins-comp-settlement&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="530" y="507" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="InsureTech Web&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="770" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="core-app&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="770" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="client-info&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="770" y="411" as="geometry" />
+        </mxCell>
+        <mxCell id="dPPGfZCv8qoj6xJnQ74Q-228" edge="1" parent="1" source="25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="ins-product-aggregator&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="770" y="459" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="ins-comp-settlement&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="770" y="507" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="InsureTech Web&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="1010" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="core-app&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="1010" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="client-info&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="1010" y="411" as="geometry" />
+        </mxCell>
+        <mxCell id="30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="ins-product-aggregator&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="1010" y="459" as="geometry" />
+        </mxCell>
+        <mxCell id="31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="ins-comp-settlement&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;replica&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="1010" y="507" as="geometry" />
+        </mxCell>
+        <mxCell id="32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="PostgreSQL HA Cluster&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Patroni / managed PG HA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="95" x="520" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="33" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="PostgreSQL Primary" vertex="1">
+          <mxGeometry height="80" width="170" x="540" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="34" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Standby Replica (sync)" vertex="1">
+          <mxGeometry height="80" width="170" x="770" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="35" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Standby Replica (sync)" vertex="1">
+          <mxGeometry height="80" width="170" x="1000" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="36" parent="1" style="shape=mxgraph.basic.folder;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="WAL Archiving / PITR" vertex="1">
+          <mxGeometry height="70" width="180" x="540" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="Monitoring / Alerting / Logging&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;SLI/SLO, DB lag, backup jobs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="170" x="1000" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="HPA + anti-affinity + PodDisruptionBudget&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;горизонтальное масштабирование по зонам&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="190" x="1000" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Regional Application Load Balancer&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;health check Ingress&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="220" x="1790" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Ingress Controller" vertex="1">
+          <mxGeometry height="70" width="180" x="2170" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="Kubernetes cluster&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;минимальная мощность, готов к failover&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="320" x="1860" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="42" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="PostgreSQL DR Replica&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;async cross-region replication&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="190" x="1790" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="43" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Promoted Primary after failover" vertex="1">
+          <mxGeometry height="90" width="190" x="2090" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="44" parent="1" style="shape=mxgraph.basic.folder;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Backup restore / snapshots" vertex="1">
+          <mxGeometry height="70" width="200" x="1860" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="Monitoring / DR runbooks" vertex="1">
+          <mxGeometry height="70" width="180" x="2260" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Страховые компании&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;REST / SOAP / GraphQL&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="170" x="2380" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;align=center;verticalAlign=middle;fontColor=#000000;" value="Платёжный сервис" vertex="1">
+          <mxGeometry height="70" width="170" x="2380" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="Комментарий: выбраны независимые Kubernetes-кластеры по регионам, а не растянутый кластер. Это снижает риск межрегиональных сбоев и упрощает DR failover." vertex="1">
+          <mxGeometry height="100" width="270" x="1765" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="Failover strategy: Active-Passive. Клиент идёт через Global DNS/GSLB. При недоступности primary region трафик переключается в DR region." vertex="1">
+          <mxGeometry height="100" width="220" x="2090" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="Шардирование БД не используется: объём данных 50 GB, целевые RTO/RPO достигаются HA, репликацией и PITR backup." vertex="1">
+          <mxGeometry height="110" width="180" x="540" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="51" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;" target="6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="205" />
+              <mxPoint x="190" y="205" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52" parent="51" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;" value="HTTPS" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="-10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="55" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="294" />
+              <mxPoint x="140" y="294" />
+            </Array>
+            <mxPoint x="100" y="294" as="sourcePoint" />
+            <mxPoint x="220" y="294" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="56" parent="55" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;" value="HTTPS / API" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="-10" y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="57" edge="1" parent="1" source="7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="58" parent="57" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;" value="origin fetch" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="40" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="59" edge="1" parent="1" source="6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="60" parent="59" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="primary route" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="20" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="61" edge="1" parent="1" source="1IxOFmZ9J515l1AEp_BZ-255" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="39">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="310" y="170" as="sourcePoint" />
+            <mxPoint x="1580" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="63" edge="1" parent="1" source="11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="64" parent="63" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="health check + traffic" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint y="45" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="65" edge="1" parent="1" source="39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="66" parent="65" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="health check + traffic" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="67" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="620" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="68" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="510" y="250" />
+              <mxPoint x="510" y="383" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="69" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="500" y="250" />
+              <mxPoint x="500" y="431" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="70" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="480" y="250" />
+              <mxPoint x="480" y="479" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="71" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="460" y="250" />
+              <mxPoint x="460" y="527" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="72" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="860" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="73" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="230" />
+              <mxPoint x="980" y="383" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="24">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="431" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="75" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="479" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="76" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="527" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="77" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="27">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="1100" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="78" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="980" y="250" />
+              <mxPoint x="980" y="383" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="79" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="29">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="980" y="250" />
+              <mxPoint x="980" y="431" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="80" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="30">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="980" y="250" />
+              <mxPoint x="980" y="479" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="81" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="31">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="250" />
+              <mxPoint x="980" y="250" />
+              <mxPoint x="980" y="527" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="82" edge="1" parent="1" source="18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="383" />
+              <mxPoint x="740" y="600" />
+              <mxPoint x="625" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="84" edge="1" parent="1" source="23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="383" />
+              <mxPoint x="740" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="85" parent="84" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="read/write" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="86" edge="1" parent="1" source="28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="383" />
+              <mxPoint x="980" y="600" />
+              <mxPoint x="625" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="87" parent="86" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="read/write" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="78" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="88" edge="1" parent="1" source="20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;" target="46">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="500" />
+              <mxPoint x="1940" y="500" />
+              <mxPoint x="1940" y="410" />
+              <mxPoint x="2465" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="89" parent="88" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="API" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="38" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="90" edge="1" parent="1" source="25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;" target="46">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="500" />
+              <mxPoint x="1940" y="500" />
+              <mxPoint x="1940" y="410" />
+              <mxPoint x="2465" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="92" edge="1" parent="1" source="30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;" target="46">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="500" />
+              <mxPoint x="1770" y="500" />
+              <mxPoint x="1770" y="270" />
+              <mxPoint x="2465" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="94" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="265" />
+              <mxPoint x="1830" y="265" />
+              <mxPoint x="1830" y="484" />
+            </Array>
+            <mxPoint x="620" y="320" as="sourcePoint" />
+            <mxPoint x="2060" y="484" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="95" parent="94" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="payment redirect" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="343" y="-45" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="98" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="265" />
+              <mxPoint x="1840" y="265" />
+              <mxPoint x="1840" y="475" />
+            </Array>
+            <mxPoint x="1100.0000000000005" y="310" as="sourcePoint" />
+            <mxPoint x="2060" y="475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="99" parent="98" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="payment redirect" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="320" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="100" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="101" parent="100" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="cache" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="102" edge="1" parent="1" source="33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="103" parent="102" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="sync replication" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="10" y="40" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="104" edge="1" parent="1" source="33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="35">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="625" y="700" />
+              <mxPoint x="1085" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="105" parent="104" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="sync replication" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="106" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="790" />
+            </Array>
+            <mxPoint x="625" y="790" as="sourcePoint" />
+            <mxPoint x="620.0322580645161" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="107" parent="106" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="WAL / PITR" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="40" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="108" edge="1" parent="1" source="33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;" target="42">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="625" y="800" />
+              <mxPoint x="1510" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="109" parent="108" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="async cross-region replication" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="-85" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="110" edge="1" parent="1" source="42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="111" parent="110" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="promote on failover" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="112" edge="1" parent="1" source="42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="113" parent="112" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="snapshots / restore" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="17" y="-24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="116" edge="1" parent="1" source="41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="117" parent="116" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="app DB connection" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="118" edge="1" parent="1" source="40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="119" parent="118" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="traffic after failover" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="120" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="37">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="690" />
+              <mxPoint x="980" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="121" parent="120" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="metrics/logs" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="-40" y="125" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="122" edge="1" parent="1" source="40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;fontColor=#000000;" target="45">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2260" y="470" />
+              <mxPoint x="2340" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="123" parent="122" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="metrics/logs" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint x="-45" y="-29" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sfvX7E3skao7noLadGRp-129" edge="1" parent="1" source="37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=1;entryDx=0;entryDy=-15;entryPerimeter=0;" target="33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="875" />
+              <mxPoint x="770" y="830" />
+              <mxPoint x="710" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="200" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;fontStyle=1;" value="Kafka / Event Streaming&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;topics: product-events, tariff-events, policy-events&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="830" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="202" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="Outbox relay&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;core-app&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="1240" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="205" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="Task3 update:&lt;br&gt;polling REST заменён на Event-Streaming.&lt;br&gt;core-app и ins-comp-settlement подписываются на события каталога.&lt;br&gt;ins-comp-settlement получает оформленные страховки из policy-events." vertex="1">
+          <mxGeometry height="90" width="430" x="520" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="206" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="DR note:&lt;br&gt;в DR-контуре должны быть готовы Kafka/consumer-компоненты для failover.&lt;br&gt;События и локальные реплики восстанавливаются из БД и брокера." vertex="1">
+          <mxGeometry height="100" width="250" x="2330" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="220" edge="1" parent="1" source="20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="201" value="catalog updates">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="630" />
+              <mxPoint x="970" y="630" />
+              <mxPoint x="970" y="436" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="221" edge="1" parent="1" source="18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" target="202" value="policy updates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="222" edge="1" parent="1" source="201" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9673a6;fontSize=11;dashed=1;" target="200" value="publish product/tariff events">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="223" edge="1" parent="1" source="202" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9673a6;fontSize=11;dashed=1;" target="200" value="publish policy events">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="224" edge="1" parent="1" source="200" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#b85450;fontSize=11;" target="18" value="consume product/tariff events">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="975" />
+              <mxPoint x="800" y="1060" />
+              <mxPoint x="500" y="1060" />
+              <mxPoint x="500" y="383" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="225" edge="1" parent="1" source="200" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#b85450;fontSize=11;" target="21" value="&lt;span style=&quot;background-color: rgb(0, 0, 0);&quot;&gt;consume product/tariff + policy events&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.3556" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="730" y="975" />
+              <mxPoint x="730" y="527" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="227" edge="1" parent="1" source="204" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#6c8ebf;fontSize=11;dashed=1;" target="202" value="read outbox">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1095" y="1110" />
+              <mxPoint x="740" y="1110" />
+              <mxPoint x="740" y="260" />
+              <mxPoint x="1310" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="230" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="Task4 update:&lt;br&gt;&lt;b&gt;OSAGO online&lt;/b&gt; — core-app принимает заявку, osago-aggregator асинхронно запрашивает страховые компании и публикует предложения по мере поступления." vertex="1">
+          <mxGeometry height="70" width="440" x="520" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="231" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="API for Web → core-app&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;REST: POST /osago/applications&lt;br&gt;SSE: GET /osago/applications/{id}/offers/stream&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="290" x="520" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="232" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=center;verticalAlign=middle;spacing=4;fontColor=#000000;" value="osago-aggregator&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;create заявки в страховых компаниях&lt;br&gt;poll offer until response / timeout 60s&lt;br&gt;publish OfferReceived / OfferTimeout / OfferFailed&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="290" x="860" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="233" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontColor=#000000;" value="osago-aggregator DB&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;correlationId, insurerRequestId,&lt;br&gt;polling status, deadlines,&lt;br&gt;lease/lock, outbox table&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="190" x="880" y="1490" as="geometry" />
+        </mxCell>
+        <mxCell id="235" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontColor=#000000;" value="Redis Pub/Sub&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;fan-out SSE обновлений между экземплярами core-app&lt;br&gt;sticky sessions не требуются&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="290" x="520" y="1490" as="geometry" />
+        </mxCell>
+        <mxCell id="236" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="core-app ↔ osago-aggregator&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;интеграция через Kafka:&lt;br&gt;core-app публикует команду создания заявки,&lt;br&gt;osago-aggregator публикует события по предложениям&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="1180" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="237" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="Multi-instance note&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;osago-aggregator хранит состояние polling в своей БД и использует lease/lock, чтобы несколько экземпляров не опрашивали одну и ту же insurer-request параллельно.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="270" x="1180" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="238" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;fontColor=#000000;" value="Resilience patterns on osago-aggregator → insurers&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;[TO] Timeout = max 60s&lt;br&gt;[RT] Retry for transient errors&lt;br&gt;[CB] Circuit Breaker per insurer adapter&lt;br&gt;[RL] Rate Limiting per insurer&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="270" x="1180" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="239" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=top;spacing=6;" value="OSAGO insurer API pattern&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;POST create application&lt;br/&gt;GET offer by application&lt;br/&gt;предложения отображаются пользователю сразу после получения&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="170" x="2380" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="240" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#6c8ebf;fontSize=11;" target="18" value="REST create OSAGO application">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="210" />
+              <mxPoint x="110" y="330" />
+              <mxPoint x="500" y="330" />
+              <mxPoint x="500" y="383" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="241" edge="1" parent="1" source="18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#6c8ebf;fontSize=11;dashed=1;" target="4" value="SSE live offers stream">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="383" />
+              <mxPoint x="450" y="300" />
+              <mxPoint x="80" y="300" />
+              <mxPoint x="80" y="205" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="242" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#82b366;fontSize=11;" value="write OSAGO request + outbox">
+          <mxGeometry relative="1" x="0.3792" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1450" y="407" />
+              <mxPoint x="1450" y="347" />
+            </Array>
+            <mxPoint x="710" y="407" as="sourcePoint" />
+            <mxPoint x="1380" y="347" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="243" edge="1" parent="1" source="202" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9673a6;fontSize=11;" target="200" value="publish OsagoRequestCreated">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1310" y="340" />
+              <mxPoint x="1450" y="340" />
+              <mxPoint x="1450" y="975" />
+              <mxPoint x="1080" y="975" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="244" edge="1" parent="1" source="200" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#b85450;fontSize=11;" target="232" value="consume OsagoRequestCreated">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="1110" />
+              <mxPoint x="1010" y="1110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="245" edge="1" parent="1" source="232" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#82b366;fontSize=11;" target="233" value="persist correlation / polling state + outbox">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1005" y="1450" />
+              <mxPoint x="1005" y="1490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="246" edge="1" parent="1" source="233" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9673a6;fontSize=11;" target="234" value="read outbox">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="1540" />
+              <mxPoint x="1110" y="1540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="247" edge="1" parent="1" source="234" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9673a6;fontSize=11;" target="200" value="publish OfferReceived / Timeout / Failed">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1090" y="1540" />
+              <mxPoint x="1160" y="1540" />
+              <mxPoint x="1160" y="1460" />
+              <mxPoint x="1480" y="1460" />
+              <mxPoint x="1480" y="975" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="248" edge="1" parent="1" source="200" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#b85450;fontSize=11;" target="18" value="consume OSAGO offer events">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="1090" />
+              <mxPoint x="470" y="1090" />
+              <mxPoint x="470" y="383" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="249" edge="1" parent="1" source="18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#b85450;fontSize=11;dashed=1;" target="235" value="publish SSE notification">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="383" />
+              <mxPoint x="490" y="1538" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="250" edge="1" parent="1" source="235" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#b85450;fontSize=11;dashed=1;" target="18" value="fan-out to all core-app replicas">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="1538" />
+              <mxPoint x="490" y="1090" />
+              <mxPoint x="460" y="1090" />
+              <mxPoint x="460" y="383" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="251" edge="1" parent="1" source="232" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#6c8ebf;fontSize=11;" target="46" value="[CB][RT][TO=60s][RL] create + poll offer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1005" y="1330" />
+              <mxPoint x="1600" y="1330" />
+              <mxPoint x="1600" y="410" />
+              <mxPoint x="2465" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1IxOFmZ9J515l1AEp_BZ-253" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.2;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1IxOFmZ9J515l1AEp_BZ-255" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="150" />
+            </Array>
+            <mxPoint x="310" y="170" as="sourcePoint" />
+            <mxPoint x="1900" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1IxOFmZ9J515l1AEp_BZ-254" parent="1IxOFmZ9J515l1AEp_BZ-253" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" value="failover route" vertex="1">
+          <mxGeometry height="1" relative="1" width="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
